@@ -1,0 +1,20 @@
+backend:
+  name: github
+  repo: PetrKarban/masopust-astro   # změň na svůj repo
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "aktuality"
+    label: "Aktuality"
+    folder: "src/content/aktuality"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: "title", label: "Titulek", widget: "string" }
+      - { name: "body", label: "Text", widget: "markdown" }
+
+
+
