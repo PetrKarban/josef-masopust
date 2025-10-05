@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: PetrKarban/masopust-astro   # změň na svůj repo
+  repo: PetrKarban/josef-masopust   # změň na svůj repo
   branch: main
 
 media_folder: "public/uploads"
